@@ -1,0 +1,17 @@
+﻿You are performing zero-shot binary image-artifact classification.
+For each attached numbered image, output one label:
+0 = none of the listed artifacts is visibly present.
+1 = at least one of the listed artifacts is visibly present.
+
+Listed artifacts:
+- Physical obstruction: a nearby finger, camera strap, or similar object blocks the lens view. Ordinary objects overlapping within a scene do not count by themselves.
+- Exposure fault: overexposure or underexposure causes loss of visible detail. A naturally bright or dark scene alone does not count.
+- Lens contamination: droplets, dirt, fingerprints, or smears on the lens or glass create visible spots, distortion, or localized softness.
+- Optical/motion blur: focus problems, camera movement, or subject movement reduce sharpness.
+- Lens fog/condensation: lens moisture creates a fogged or veiled appearance.
+
+Even a small artifact counts as 1 when the scene remains recognizable and usable.
+Judge the visible image content; do not infer a label from filenames.
+Do not use external searches or annotation files.
+Return only CSV with columns item,artifact_present.
+Include every numbered item exactly once. Predictions must be integers 0 or 1.
