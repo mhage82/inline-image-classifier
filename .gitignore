@@ -231,3 +231,6 @@ __marimo__/
 !/baseline/results/trained/model.joblib
 /baseline/cache/
 /baseline/llm/batches/
+
+# Cached features generated for Venkat's models.
+/final_project/candidates/venkat/inline-image-classifier-v-2/features/
