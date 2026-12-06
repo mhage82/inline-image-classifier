@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "seed": 20261104,
+  "master_sha256": "6238b11cbc8e497496dc7ab12469afbdd8208beee0ef471577bff3c37c2c84dc",
+  "retained_images": 1177,
+  "dropped_image_ids": [
+    "img-a916992d1baef18dea4e7843df621b192cb609496493df388e1f5500e36edaf2",
+    "img-c7d97071402c125f70e47ef0bffe89576b19e634e4cb57662bd8eab4a7476319",
+    "img-cce313acfa9aac2e1d4a5e229730100e5bdd3d71033c05702134714894ed06b1",
+    "img-d35a4a7d3c266dd9ed1cc8231abc9c49758296da6a88e49e0dbb40f0118e0061",
+    "img-f2599ae31494bb03c27d5bcb252cc9cb71ff2e63c97b4ddb3250793ae41ed67d"
+  ],
+  "splits": {
+    "train": {
+      "count": 823,
+      "labels": {
+        "0": 375,
+        "1": 448
+      }
+    },
+    "validation": {
+      "count": 118,
+      "labels": {
+        "0": 54,
+        "1": 64
+      }
+    },
+    "test": {
+      "count": 236,
+      "labels": {
+        "0": 108,
+        "1": 128
+      }
+    }
+  },
+  "test_usage": {
+    "Public": {
+      "count": 118,
+      "labels": {
+        "0": 54,
+        "1": 64
+      }
+    },
+    "Private": {
+      "count": 118,
+      "labels": {
+        "0": 54,
+        "1": 64
+      }
+    }
+  },
+  "conversions": [
+    {
+      "image_id": "img-124f0fd6da10c53f560b9e1795bfc4ec01c244f03625cfeeae15c67579fa4764",
+      "source_filename": "image_0888.heic",
+      "packaged_filename": "image_0888.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-968a03cb0f56fcd53f7575e537f53f1044a9245b788bd34b3f0bbf7ea6d5ea15",
+      "source_filename": "image_0923.heic",
+      "packaged_filename": "image_0923.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-41d46eefccc901258deec183ed1977738b8c2813315fa8ca35a2d8dba388eee0",
+      "source_filename": "image_0868.heic",
+      "packaged_filename": "image_0868.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-c5cc99cfeb89148e53458e9c5b6cee9862947826ad41c426cdbc60b739c22ffa",
+      "source_filename": "image_0863.heic",
+      "packaged_filename": "image_0863.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-f1a572ab38cdb029f4b8a21e0f03a27194e83f0c86c2aed72ae91fdd26db8659",
+      "source_filename": "image_0873.heic",
+      "packaged_filename": "image_0873.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-8572d5740e65537b04f65ade877e62c26905181f1c1b6a15ed5321ed9f5a866e",
+      "source_filename": "image_0933.avif",
+      "packaged_filename": "image_0933.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-504ddce600c24e12df94ee363d486db49b82b11b103028c16313e925273a2602",
+      "source_filename": "image_0906.heic",
+      "packaged_filename": "image_0906.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-4c8354590482c4595b4a96fab724e1a10ac7baf8c862f3faecc61571b0432a87",
+      "source_filename": "image_0852.heic",
+      "packaged_filename": "image_0852.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-f2c40f944ffb673b8e877e81cf4c438a61504522b3d59640f5f4fbf4bdf767ed",
+      "source_filename": "image_0859.heic",
+      "packaged_filename": "image_0859.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-723c0d64b9b983c781a007959de0f25438f97ddc7691184d8c19379a9a62b5c0",
+      "source_filename": "image_0872.heic",
+      "packaged_filename": "image_0872.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-3450d5b05870140b2bd022dfbe4ad9f1af214bdaf1d2fbb456861353b2878e96",
+      "source_filename": "image_0875.heic",
+      "packaged_filename": "image_0875.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-e230be9af7af2648a3a87429f06b6fc3c01c49792ce764fb3eba76696fc9fb20",
+      "source_filename": "image_0833.heic",
+      "packaged_filename": "image_0833.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-dd6f50189a1a53e12cea428e58ab80303a18ac1eee4d1014e9f508555e51b23b",
+      "source_filename": "image_0924.heic",
+      "packaged_filename": "image_0924.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-52daae924258d365dc40ffa5b44dce28860b97336aed7d8685fd3fa9e3795a91",
+      "source_filename": "image_0911.heic",
+      "packaged_filename": "image_0911.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-2f46ca6a618f21ed4aa6cece4a92b4b897d2a6dbbc52903a5adc6eca6a6f66f1",
+      "source_filename": "image_0910.heic",
+      "packaged_filename": "image_0910.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-48908deaa09ebb05fa309ae9ae06cdb328bbc1a46556d427d20b5bfcf56255f4",
+      "source_filename": "image_0885.heic",
+      "packaged_filename": "image_0885.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-3d50d206e76ef25cfacc3eeb651c2aaa7d60ba927377b5ff481b8d9f5a682d2c",
+      "source_filename": "image_0840.heic",
+      "packaged_filename": "image_0840.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-2594032b0c17907cd723c44535fdb0c7bda4e49aede0ba9cf4b9e441ee5fb2f3",
+      "source_filename": "image_0851.heic",
+      "packaged_filename": "image_0851.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-a73bba53e6b5851b98063cab5bfc61cf30547fe74fd2e4d0606cc6c83b92cfdc",
+      "source_filename": "image_0922.heic",
+      "packaged_filename": "image_0922.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-ba0e3ae72959b0b3d9844ec3898e5ce15dcb7b7356abd9d5db617560030451f5",
+      "source_filename": "image_0830.heic",
+      "packaged_filename": "image_0830.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-5e9eaeb2c6edf76931bd6f583a441d7901ae1d35f1662df18311afd17fad894c",
+      "source_filename": "image_0884.heic",
+      "packaged_filename": "image_0884.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-da38ceedfa58cd7118bc417307223cf1a785c7b6b5c071d8203e8aadf66daa01",
+      "source_filename": "image_0865.heic",
+      "packaged_filename": "image_0865.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-b2bcbcc7ece5e56821bafb36e8308a980f91e139013f99f971e597617e6f17da",
+      "source_filename": "image_0829.heic",
+      "packaged_filename": "image_0829.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-20d1b70c0c816d75137c83c7049861e3776222b8c33ce5261d6c058145943b5e",
+      "source_filename": "image_0920.heic",
+      "packaged_filename": "image_0920.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-d630a3cf7d5decc2ccf56dbba6cc9363f48b6959edee47f8582833ed7d48b702",
+      "source_filename": "image_0903.heic",
+      "packaged_filename": "image_0903.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-123ddc41630f299c5d46d077f448f560bd0b480993a6c35d061a14f3a94a2515",
+      "source_filename": "image_0825.heic",
+      "packaged_filename": "image_0825.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-cacc916fb9df1c2b8653cd012e888699b537c18427a58af6368fab630a6764b6",
+      "source_filename": "image_0919.heic",
+      "packaged_filename": "image_0919.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-9b5b39a4e45ae99fb25e90f4efa37f00890d82635334d0176fbec5f3663908f1",
+      "source_filename": "image_0870.heic",
+      "packaged_filename": "image_0870.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-fbe77f97488d289b439af5977d4193cfc0b8199cf2f88711d9e49f0733dbaded",
+      "source_filename": "image_0839.heic",
+      "packaged_filename": "image_0839.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-8f423075d1c1b887956960672d41bd3f681a84053f5c1dcf39e3d270d1d61bb2",
+      "source_filename": "image_0866.heic",
+      "packaged_filename": "image_0866.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-49e45b0762b36139f583ef6e178a41db3500ca69cc39da904957fbfa7b74fd72",
+      "source_filename": "image_0832.heic",
+      "packaged_filename": "image_0832.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-5bf5cded17ae3a7ec439a2d868c03d5bf80369fa007eadd1be982f38417c575b",
+      "source_filename": "image_0827.heic",
+      "packaged_filename": "image_0827.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-33fa7f5ae92992ccc8f9551f52b303f6b924da011dc1a7b3f050adba80d3a5dd",
+      "source_filename": "image_0869.heic",
+      "packaged_filename": "image_0869.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-6e23e5f99da7e5e713f98df0f3902cf971a34032ff699e394f58e5c0bb5c3195",
+      "source_filename": "image_0877.heic",
+      "packaged_filename": "image_0877.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-a809067dac45b8b71dbbb115f37fb6b41f4e9cf617190beb350a5c24b58bca7c",
+      "source_filename": "image_0849.heic",
+      "packaged_filename": "image_0849.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-d54babc988c19eeb9f573919e0196e3addd0d3428aba4dd9db6cc0ab3a87bacf",
+      "source_filename": "image_0867.heic",
+      "packaged_filename": "image_0867.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-8333aa88a27618ad194a031d76e4917d7f81ad60eec1d75662a4c3ef86c5f19d",
+      "source_filename": "image_0826.heic",
+      "packaged_filename": "image_0826.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-d1964a1038b19e14f558e5ccd3663ae7463b43975ce2685ac4c45bcefbc77ee0",
+      "source_filename": "image_0913.heic",
+      "packaged_filename": "image_0913.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-e95d39369801a7c16eb2d0052b31a074b0dd8167f62119474fb2683e922d7fa8",
+      "source_filename": "image_0856.heic",
+      "packaged_filename": "image_0856.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-765b22c4a7cbb5aab3340b80f5f1b3ab203fc828456a2268a3acb6434e382ec5",
+      "source_filename": "image_0842.heic",
+      "packaged_filename": "image_0842.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-4a95eafebe04f99b3605f19928725b345cb12a4a42ac7665a7e4608437a01d2e",
+      "source_filename": "image_0836.heic",
+      "packaged_filename": "image_0836.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-be0107c657bbfe696b7116df5a4959ca60d5c76dc2ad9aaa0c392760cd34d2b3",
+      "source_filename": "image_0894.heic",
+      "packaged_filename": "image_0894.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-49e9df2e9e19a21c52d4d186155c548d61429cbaf714fa0c820c7ed4e382c76f",
+      "source_filename": "image_0857.heic",
+      "packaged_filename": "image_0857.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-86a81f23132b2df14721d991f28f0073a0718d894d01ec44d5b109c1b0ac15cd",
+      "source_filename": "image_0834.heic",
+      "packaged_filename": "image_0834.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-539bf0da9c01096caea66df170999f2586d48fdae025c3537833f37229ac4b40",
+      "source_filename": "image_0864.heic",
+      "packaged_filename": "image_0864.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-6a01858c8a51761c1996d1954e1dd81e4660cf6d16ceb85af96f713cf8c743f9",
+      "source_filename": "image_0874.heic",
+      "packaged_filename": "image_0874.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-8fe408bf0e3c96f8625eed2a2713262435cd8d9b0847f50d0ee0577e43e7445e",
+      "source_filename": "image_0843.heic",
+      "packaged_filename": "image_0843.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-473ffaabe1f45c6227dd7de21c80595157ce737c9f9e5c41013ff5efc76024d8",
+      "source_filename": "image_0871.heic",
+      "packaged_filename": "image_0871.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-be20fb6c6580c60f87f85dd1b9bf4354a82217d7982f2cb78ca354d3310cd185",
+      "source_filename": "image_0828.heic",
+      "packaged_filename": "image_0828.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-0b5f6f6e253822c029b5c46a2ec59730394a2d5bfdae4e66363c92ece738a7ca",
+      "source_filename": "image_0917.heic",
+      "packaged_filename": "image_0917.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    },
+    {
+      "image_id": "img-cb32989a2e790289f7b00d9a2cf30b7ad06944836a58c579f6c6df461d5313a9",
+      "source_filename": "image_0876.heic",
+      "packaged_filename": "image_0876.png",
+      "conversion": "primary frame, EXIF orientation applied, PNG, no resizing"
+    }
+  ],
+  "image_policy": "Copy JPEG/PNG/WebP originals unchanged; HEIC/AVIF decoded to full-resolution PNG. Originals are never modified.",
+  "split_unit": "unique original-file SHA-256 image_id; exact duplicates excluded upstream; near duplicates not assessed",
+  "scoring_plan": "Binary F1 for artifact-present class (1); submit hard 0/1 labels. Report precision, recall, and accuracy separately. Configure Kaggle to match before launching."
+}
